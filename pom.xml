@@ -28,7 +28,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
-                <version>3.14.0</version>
+                <version>3.16.0</version>
                 <configuration>
                     <compilerArgs>
                         <!-- Kriteria sesi 1: program dikompilasi tanpa raw type / unchecked warning -->
